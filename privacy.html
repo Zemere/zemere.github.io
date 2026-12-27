@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Zemere Studios</title>
+  <link rel="icon" href="./icon.png" />
+  <style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #09090b;
+  color: #f4f4f5;
+  line-height: 1.65;
+}
+.wrap {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 40px 24px 64px;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 32px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #27272a;
+}
+header img {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+}
+header .brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #f4f4f5;
+  text-decoration: none;
+}
+nav {
+  margin-left: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 0.92rem;
+}
+nav a {
+  color: #a1a1aa;
+  text-decoration: none;
+}
+nav a:hover { color: #f4f4f5; }
+h1 { font-size: 2rem; margin: 0 0 12px; letter-spacing: -0.02em; }
+h2 { font-size: 1.25rem; margin: 32px 0 10px; color: #f4f4f5; }
+p, li { color: #d4d4d8; }
+.meta { color: #a1a1aa; font-size: 0.92rem; margin-bottom: 24px; }
+.card {
+  background: #18181b;
+  border: 1px solid #27272a;
+  border-radius: 12px;
+  padding: 20px 22px;
+  margin: 20px 0;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+.grid .card { margin: 0; }
+.card h3 { margin: 0 0 6px; font-size: 1rem; color: #f4f4f5; }
+.card p { margin: 0; font-size: 0.94rem; }
+a { color: #f87171; }
+a:hover { color: #fca5a5; }
+footer {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid #27272a;
+  font-size: 0.88rem;
+  color: #a1a1aa;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+footer a { color: #a1a1aa; text-decoration: none; }
+footer a:hover { color: #f4f4f5; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="./icon.png" alt="Zemere Studios icon" />
+      <a class="brand" href="./">Zemere Studios</a>
+      <nav>
+        <a href="./">Home</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./terms.html">Terms</a>
+        <a href="./data-deletion.html">Data Deletion</a>
+      </nav>
+    </header>
+    
+<h1>Privacy Policy</h1>
+<p class="meta">Effective date: December 22, 2026 &middot; Last updated: December 24, 2026</p>
+
+<p>Zemere Studios ("we", "our") is a Windows desktop application that helps creators record, edit, and optionally upload video clips to platforms they connect. This Privacy Policy explains what information Zemere Studios accesses, how it is used, and how you control it.</p>
+
+<h2>1. Local-First Design</h2>
+<p>Video recordings, audio tracks, project edits, and exported files are processed and stored locally on your computer. Zemere Studios does not upload your recordings to our servers.</p>
+
+<h2>2. YouTube API Services &amp; Google User Data</h2>
+<p>Zemere Studios uses <strong>YouTube API Services</strong> when you choose to connect your YouTube channel. By using Zemere Studios' YouTube features, you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of your data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>When you connect YouTube, Google asks you to approve these permissions. Zemere Studios uses each one only for the feature described:</p>
+<ul>
+  <li><strong>Email address</strong> (<code>openid</code>, <code>email</code>): to show which Google account is connected in Zemere Studios.</li>
+  <li><strong>Upload videos</strong> (<code>youtube.upload</code>): to upload a finished video to your channel when you click Upload in the editor.</li>
+  <li><strong>Manage your YouTube account</strong> (<code>youtube.force-ssl</code>): to read your channel's details, your uploaded videos and their public statistics for the Stats page, and to read comments on your channel and post replies that you write in the Comments Inbox.</li>
+  <li><strong>View YouTube Analytics</strong> (<code>yt-analytics.readonly</code>): to show daily views and subscribers gained on the Stats page trend chart.</li>
+</ul>
+<p><strong>Storage:</strong> Your Google sign-in tokens (and the connected account's email address) are saved only on your own computer, in Zemere Studios' app data folder. They are encrypted using your Windows user account's encryption (via Electron's <code>safeStorage</code>, which uses Windows DPAPI) whenever that encryption is available. Stats snapshots are also kept locally so the trend chart can show changes over time, and the Comments Inbox keeps a local list of comments you have marked as done. Zemere Studios has no server of its own, so none of this Google user data is sent to us or to anyone other than Google/YouTube.</p>
+<p><strong>Sharing:</strong> Zemere Studios does not sell Google user data, does not use it for advertising, and does not use it to train AI models. It is used only to provide the upload, Stats, and Comments features you see in the app.</p>
+<p>Zemere Studios' use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>3. Other Connected Social Accounts &amp; OAuth Data</h2>
+<p>If you choose to connect a third-party account, Zemere Studios uses official OAuth authorization flows to obtain only the permissions you grant:</p>
+<ul>
+  <li><strong>TikTok APIs:</strong> Used for account sign-in (Login Kit), retrieving basic profile info and video statistics when authorized, and uploading videos you explicitly select via the Content Posting API.</li>
+  <li><strong>Meta (Instagram &amp; Facebook) APIs:</strong> Used to connect accounts you authorize, publish Reels or videos you explicitly select, retrieve insights/statistics, and display or manage comments when authorized.</li>
+</ul>
+
+<h2>4. Storage &amp; Security</h2>
+<p>OAuth access tokens and refresh tokens are stored locally on your device inside Zemere Studios' desktop configuration so you can stay signed in between sessions. We do not run a centralized database holding your account tokens or personal videos.</p>
+
+<h2>5. Data Sharing &amp; Advertising</h2>
+<p>We do not sell, rent, or trade your personal information or platform API data. Data retrieved from YouTube, TikTok, Instagram, or Facebook is never used for advertising, profiling, or training AI models.</p>
+
+<h2>6. Revoking Access &amp; Deletion</h2>
+<p>You can disconnect any linked account inside Zemere Studios or revoke Zemere Studios' access directly through the platform's security settings:</p>
+<ul>
+  <li>Google / YouTube: <a href="https://security.google.com/settings/security/permissions">Google security settings (third-party apps with account access)</a></li>
+  <li>TikTok: Settings &rarr; Security &rarr; Manage app permissions</li>
+  <li>Facebook / Instagram: Settings &rarr; Security &rarr; Apps and websites</li>
+</ul>
+<p>When you sign out of YouTube inside Zemere Studios, Zemere Studios revokes its Google token and deletes the saved tokens from your computer. You can also ask us to delete any data we hold about you; because Zemere Studios stores your data only on your own PC, deleting Zemere Studios' app data folder removes it. Deleting data stored by Zemere Studios does not delete anything stored on YouTube. To delete videos or comments on YouTube, use YouTube or YouTube Studio.</p>
+<p>For full details, see our <a href="./data-deletion.html">Data Deletion Instructions</a>.</p>
+
+<h2>7. Contact</h2>
+<p>Questions or complaints about this Privacy Policy or Zemere Studios' privacy practices, including its use of YouTube data, can be sent to <a href="mailto:melloyourfellow@gmail.com">melloyourfellow@gmail.com</a>.</p>
+
+    <footer>
+      <span>&copy; 2026 Zemere Studios</span>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+      <a href="./data-deletion.html">Data Deletion</a>
+      <a href="mailto:melloyourfellow@gmail.com">melloyourfellow@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
