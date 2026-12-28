@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Zemere Studios — Desktop Clip Recorder, Editor & Uploader</title>
+  <title>Zemere Studios — Desktop Gameplay Recorder, Clip Editor &amp; YouTube Uploader</title>
   <link rel="icon" href="./icon.png" />
   <style>
 :root { color-scheme: dark; }
@@ -52,7 +52,8 @@ nav a {
 }
 nav a:hover { color: #f4f4f5; }
 h1 { font-size: 2rem; margin: 0 0 12px; letter-spacing: -0.02em; }
-h2 { font-size: 1.25rem; margin: 32px 0 10px; color: #f4f4f5; }
+h2 { font-size: 1.25rem; margin: 28px 0 10px; color: #f4f4f5; }
+.card h2 { margin-top: 0; }
 p, li { color: #d4d4d8; }
 .meta { color: #a1a1aa; font-size: 0.92rem; margin-bottom: 24px; }
 .card {
@@ -99,39 +100,56 @@ footer a:hover { color: #f4f4f5; }
         <a href="./data-deletion.html">Data Deletion</a>
       </nav>
     </header>
-    
-<h1>Zemere Studios</h1>
-<p class="meta">Local-first Windows desktop app for capturing, editing, and publishing gaming clips.</p>
-<p>Zemere Studios lets creators record gameplay and audio locally, trim dead space, build 9:16 vertical Shorts and Reels with pinned screen regions, and upload finished videos straight to their connected social accounts.</p>
 
-<div class="grid">
-  <div class="card">
-    <h3>Local Capture &amp; Editing</h3>
-    <p>Record 1080p60 gameplay, microphone, and game audio directly to your own PC with bundled FFmpeg. Source recordings stay on your drive.</p>
-  </div>
-  <div class="card">
-    <h3>One-Click Social Uploads</h3>
-    <p>Optionally connect your own YouTube, TikTok, Instagram, or Facebook account using official OAuth to upload videos you explicitly choose.</p>
-  </div>
-  <div class="card">
-    <h3>Stats &amp; Comments</h3>
-    <p>View video performance metrics and manage comments for accounts you connect, strictly using official platform APIs.</p>
-  </div>
-</div>
+    <h1>Zemere Studios</h1>
+    <p class="meta">Local-first Windows desktop application for recording, editing, and publishing gaming videos.</p>
+    <p><strong>Application Purpose:</strong> Zemere Studios is a Windows desktop video recorder and clip editor built for gaming content creators. Users record their own gameplay, microphone, and game audio locally on their PC, trim and arrange clips, create 9:16 vertical Shorts with gameplay and webcam framing, add optional on-device captions, and upload finished gaming videos directly to their own connected YouTube or TikTok accounts.</p>
 
-<div class="card">
-  <h2>Platform Compliance &amp; Legal</h2>
-  <ul>
-    <li><a href="./privacy.html">Privacy Policy</a> &mdash; how Zemere Studios handles local files, OAuth tokens, and third-party API data.</li>
-    <li><a href="./terms.html">Terms of Service</a> &mdash; terms governing use of Zemere Studios.</li>
-    <li><a href="./data-deletion.html">Data Deletion Instructions</a> &mdash; how to disconnect accounts and revoke permissions at any time.</li>
-  </ul>
-  <p>Zemere Studios uses <strong>YouTube API Services</strong> to upload videos you choose to your YouTube channel and to show your channel's stats and comments. See the <a href="./privacy.html">Privacy Policy</a>, the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-  <p>Support &amp; inquiries: <a href="mailto:melloyourfellow@gmail.com">melloyourfellow@gmail.com</a></p>
-</div>
+    <div class="grid">
+      <div class="card">
+        <h3>Local Capture &amp; Editing</h3>
+        <p>Record up to 1440p60 gameplay, microphone, and game audio directly to your own drive using bundled FFmpeg. Source recordings and project files stay on your PC.</p>
+      </div>
+      <div class="card">
+        <h3>Direct Creator Uploads</h3>
+        <p>Optionally connect your own YouTube or TikTok account via official OAuth to upload finished gaming videos, titles, descriptions, and thumbnails that you explicitly select.</p>
+      </div>
+      <div class="card">
+        <h3>Channel Analytics &amp; Comments</h3>
+        <p>View performance metrics for your own videos and read or reply to comments on your own channel using official platform APIs, only when you initiate the action.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>How Zemere Studios Uses Google &amp; YouTube APIs</h2>
+      <p>Connecting a Google account is optional and only enabled when you sign in through Google OAuth inside Zemere Studios. When connected, Zemere Studios requests only the permissions required for creator publishing and channel management:</p>
+      <ul>
+        <li><strong>Upload Videos (<code>youtube.upload</code>):</strong> Uploads video files, titles, descriptions, privacy settings, and thumbnails that you explicitly choose to publish to your own YouTube channel.</li>
+        <li><strong>Channel Analytics (<code>yt-analytics.readonly</code>):</strong> Displays read-only performance metrics (views, watch time, and engagement) for your own YouTube channel inside the app.</li>
+        <li><strong>Comments Management (<code>youtube.force-ssl</code>):</strong> Lets you view and reply to comments on your own YouTube videos directly from the desktop app.</li>
+        <li><strong>Account Identity (<code>openid</code>, <code>userinfo.email</code>):</strong> Identifies which YouTube account is connected inside the app so you can verify or disconnect it at any time.</li>
+      </ul>
+      <p>Zemere Studios stores OAuth tokens locally on your device, never sells or shares Google user data with third parties, never posts automatically without your explicit action, and complies with the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+    </div>
+
+    <div class="card">
+      <h2>Content Safety &amp; Google APIs Terms of Service Compliance</h2>
+      <p>Zemere Studios is strictly a local gaming video recording, editing, and creator publishing tool. It does <strong>not</strong> provide AI image or video generation of people, does <strong>not</strong> create deepfakes, and does <strong>not</strong> use Google APIs or any software feature to generate, edit, host, or distribute AI-generated Non-Consensual Intimate Imagery (AI NCII) or sexually explicit content. Optional speech-to-text captioning runs locally on the user&rsquo;s own computer solely to transcribe spoken audio in gaming clips into subtitle text.</p>
+      <p>Zemere Studios complies with the <a href="https://developers.google.com/terms">Google APIs Terms of Service</a>, the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+    </div>
+
+    <div class="card">
+      <h2>Legal &amp; Support</h2>
+      <ul>
+        <li><a href="./privacy.html">Privacy Policy</a> &mdash; how Zemere Studios handles local files, OAuth tokens, and third-party API data.</li>
+        <li><a href="./terms.html">Terms of Service</a> &mdash; terms governing use of Zemere Studios.</li>
+        <li><a href="./data-deletion.html">Data Deletion Instructions</a> &mdash; how to disconnect accounts and revoke permissions at any time.</li>
+      </ul>
+      <p>Developer &amp; support contact: <a href="mailto:melloyourfellow@gmail.com">melloyourfellow@gmail.com</a></p>
+    </div>
 
     <footer>
-      <span>&copy; 2026 Zemere Studios</span>
+      <span>&copy; 2026 Zemere Studios &middot; zemere.com</span>
       <a href="./privacy.html">Privacy Policy</a>
       <a href="./terms.html">Terms of Service</a>
       <a href="./data-deletion.html">Data Deletion</a>
