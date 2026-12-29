@@ -101,12 +101,12 @@ footer a:hover { color: #f4f4f5; }
     </header>
     
 <h1>Data Deletion Instructions</h1>
-<p class="meta">Effective date: December 22, 2026</p>
+<p class="meta">Effective date: December 22, 2026 &middot; Last updated: December 29, 2026</p>
 
-<p>Zemere Studios operates locally on your Windows PC and does not store your videos, OAuth tokens, or social account data on our own servers. You can remove all connected account data immediately by following these steps:</p>
+<p>Zemere Studios operates locally on your Windows or Linux PC and does not store your videos, OAuth tokens, or social account data on our own servers. You can remove all connected account data immediately by following these steps:</p>
 
 <h2>1. Disconnect in Zemere Studios</h2>
-<p>Open Zemere Studios, go to <strong>Stats</strong> (connected accounts), and disconnect any linked YouTube, TikTok, Instagram, or Facebook account. This clears the stored local session token from your device.</p>
+<p>Open Zemere Studios and go to <strong>Settings &rarr; Account</strong>. For YouTube, click <strong>Sign out</strong> next to YouTube account. You can also use Sign out for YouTube on the <strong>Stats</strong> tab. Signing out of YouTube deletes the stored tokens and email address from your device and asks Google to revoke access. Saved statistics and other local records remain until you remove the local files in step 3.</p>
 
 <h2>2. Revoke Access on the Platform</h2>
 <ul>
@@ -117,7 +117,7 @@ footer a:hover { color: #f4f4f5; }
 </ul>
 
 <h2>3. Remove Local Files</h2>
-<p>To remove any remaining local app data, delete Zemere Studios' local configuration directory (<code>%APPDATA%\Zemere Studios</code> and <code>%LOCALAPPDATA%\Zemere Studios</code>) and any exported video files in your chosen Save folder.</p>
+<p>To remove any remaining local app data, delete Zemere Studios' local configuration directory (<code>%APPDATA%\Zemere Studios</code> and <code>%LOCALAPPDATA%\Zemere Studios</code>) and any exported video files in your chosen Save folder. On Linux, delete <code>~/.config/Zemere Studios</code>. If you upgraded from an earlier version named Echo, also delete the leftover <code>%APPDATA%\Echo</code> folder. Sign out before deleting these folders to revoke access, or revoke access as described in step 2.</p>
 
 <h2>4. Contact Support</h2>
 <p>If you need confirmation or assistance regarding data deletion, email <a href="mailto:melloyourfellow@gmail.com">melloyourfellow@gmail.com</a> with the subject line "Data Deletion Request".</p>
